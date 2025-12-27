@@ -1,0 +1,29 @@
+.content__header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  padding: 92px 50px 96px;
+  min-height: 293px;
+  height: 100%;
+}
+
+.header-nav--list {
+  display: flex;
+  gap: 32px;
+}
+
+.header-nav--list__item {
+  list-style: circle;
+}
+
+.header-nav--list__item:first-child {
+  list-style: none;
+}
+
+.link-image {
+  display: block;
+}
+
+.header-address {
+  text-decoration: none;
+}
